@@ -1,5 +1,5 @@
 # OSO_hack
-
+WEDO add a link to https://ethglobal.com/showcase/field-hacking-method-pv50n
 ## Executive Summary: The Power of Parsimonious Commands
 
 This project is guided by the principle of **parsimonious commands**: the idea that simple, concise strings can be incredibly powerful and enable rapid onboarding and development. Just as the HTTP 402 error is a simple string that can represent a complex system of non-pecuniary exchange, the following five commands form the core of our "sub-minimum-viable-robot," each one a powerful abstraction for a complex operation.
